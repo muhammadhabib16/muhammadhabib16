@@ -40,4 +40,6 @@
 
   <img src="./footer-wave.svg" alt="Futuristic Wave" width="100%" />
 
+  [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=muhammadhabib16&theme=0)](https://git-wrapped.com/profiles/muhammadhabib16)
+
 </div>
