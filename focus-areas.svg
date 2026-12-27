@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 185" width="100%" height="185">
+  <defs>
+    <clipPath id="card1-clip">
+      <rect x="2" y="4" width="266" height="176" rx="10" />
+    </clipPath>
+    <clipPath id="card2-clip">
+      <rect x="292" y="4" width="266" height="176" rx="10" />
+    </clipPath>
+    <clipPath id="card3-clip">
+      <rect x="582" y="4" width="266" height="176" rx="10" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace;
+    }
+    .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+    .desc { font-size: 11.5px; fill: #C9D1D9; }
+    .stack { font-size: 10.5px; fill: #8B949E; }
+  </style>
+
+  <!-- Card 1: Full-Stack & Mobile -->
+  <g class="mono">
+    <rect x="2" y="4" width="266" height="176" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <g clip-path="url(#card1-clip)">
+      <rect x="2" y="4" width="266" height="3.5" fill="#00FF41" />
+    </g>
+    <circle cx="22" cy="31" r="3.5" fill="#00FF41">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="35" class="tag" fill="#00FF41">01 // FULL-STACK &amp; MOBILE</text>
+
+    <text x="18" y="70" class="desc">Scalable web platforms and</text>
+    <text x="18" y="88" class="desc">cross-platform mobile apps.</text>
+
+    <line x1="18" y1="112" x2="252" y2="112" stroke="#30363D" stroke-width="1" />
+
+    <text x="18" y="138" class="stack">React • Next.js • Laravel</text>
+    <text x="18" y="156" class="stack">Node.js • Flutter • Kotlin</text>
+  </g>
+
+  <!-- Card 2: DevOps & Homelab -->
+  <g class="mono">
+    <rect x="292" y="4" width="266" height="176" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <g clip-path="url(#card2-clip)">
+      <rect x="292" y="4" width="266" height="3.5" fill="#7AA2F7" />
+    </g>
+    <circle cx="312" cy="31" r="3.5" fill="#7AA2F7">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="324" y="35" class="tag" fill="#7AA2F7">02 // DEVOPS &amp; HOMELAB</text>
+
+    <text x="308" y="70" class="desc">Self-hosted Linux servers,</text>
+    <text x="308" y="88" class="desc">containers &amp; CI/CD pipelines.</text>
+
+    <line x1="308" y1="112" x2="542" y2="112" stroke="#30363D" stroke-width="1" />
+
+    <text x="308" y="138" class="stack">Ubuntu • Linux • Docker</text>
+    <text x="308" y="156" class="stack">Nginx • Automation • Infra</text>
+  </g>
+
+  <!-- Card 3: AI & Cloud Systems -->
+  <g class="mono">
+    <rect x="582" y="4" width="266" height="176" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <g clip-path="url(#card3-clip)">
+      <rect x="582" y="4" width="266" height="3.5" fill="#56D4DD" />
+    </g>
+    <circle cx="602" cy="31" r="3.5" fill="#56D4DD">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3.0s" repeatCount="indefinite" />
+    </circle>
+    <text x="614" y="35" class="tag" fill="#56D4DD">03 // AI &amp; CLOUD SYSTEMS</text>
+
+    <text x="598" y="70" class="desc">System architecture, applied</text>
+    <text x="598" y="88" class="desc">ML &amp; cloud-native backends.</text>
+
+    <line x1="598" y1="112" x2="832" y2="112" stroke="#30363D" stroke-width="1" />
+
+    <text x="598" y="138" class="stack">Python • AI / Machine Learning</text>
+    <text x="598" y="156" class="stack">PostgreSQL • Supabase • Firebase</text>
+  </g>
+</svg>

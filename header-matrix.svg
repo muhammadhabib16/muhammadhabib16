@@ -1,66 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="200">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" width="100%" height="220">
   <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="848" height="218" rx="12" />
+    </clipPath>
+
     <clipPath id="typing-title">
-      <rect x="0" y="0" width="0" height="110">
-        <animate attributeName="width" from="0" to="800" dur="1.5s" fill="freeze" />
+      <rect x="140" y="62" width="0" height="52">
+        <animate attributeName="width" from="0" to="570" dur="1.4s" fill="freeze" />
       </rect>
     </clipPath>
+
     <clipPath id="typing-name">
-      <rect x="0" y="110" width="0" height="90">
-        <animate attributeName="width" from="0" to="800" begin="1.5s" dur="1.5s" fill="freeze" />
+      <rect x="140" y="112" width="0" height="42">
+        <animate attributeName="width" from="0" to="570" begin="1.4s" dur="1.2s" fill="freeze" />
       </rect>
     </clipPath>
+
+    <radialGradient id="center-vignette" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.92" />
+      <stop offset="65%" stop-color="#0D1117" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=VT323&amp;display=swap');
-    .terminal-text {
-      font-family: 'VT323', 'Courier New', Courier, monospace;
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace;
     }
     .matrix-rain {
-      font-family: 'Courier New', Courier, monospace;
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace;
       writing-mode: vertical-rl;
       text-orientation: upright;
-      letter-spacing: 6px;
+      letter-spacing: 5px;
     }
   </style>
 
-  <rect width="100%" height="100%" fill="#0D1117" />
+  <!-- Outer dark canvas -->
+  <rect x="1" y="1" width="848" height="218" rx="12" fill="#0D1117" />
 
-  <g class="matrix-rain" fill="#00FF41">
-    <text x="15" y="-120" font-size="12" opacity="0.3">1010110<animate attributeName="y" values="-120;250" dur="2.1s" repeatCount="indefinite" /></text>
-    <text x="45" y="-200" font-size="16" opacity="0.5">0110010101<animate attributeName="y" values="-200;250" dur="3.4s" repeatCount="indefinite" /></text>
-    <text x="75" y="-150" font-size="14" opacity="0.4">1101001<animate attributeName="y" values="-150;250" dur="2.6s" repeatCount="indefinite" /></text>
-    <text x="110" y="-250" font-size="18" opacity="0.6">0011010110<animate attributeName="y" values="-250;250" dur="4.2s" repeatCount="indefinite" /></text>
-    <text x="140" y="-100" font-size="12" opacity="0.2">101011<animate attributeName="y" values="-100;250" dur="1.9s" repeatCount="indefinite" /></text>
-    <text x="175" y="-300" font-size="15" opacity="0.5">010100111<animate attributeName="y" values="-300;250" dur="3.8s" repeatCount="indefinite" /></text>
-    <text x="210" y="-180" font-size="13" opacity="0.3">1110010<animate attributeName="y" values="-180;250" dur="2.9s" repeatCount="indefinite" /></text>
-    <text x="250" y="-130" font-size="16" opacity="0.6">00101101<animate attributeName="y" values="-130;250" dur="2.4s" repeatCount="indefinite" /></text>
-    <text x="290" y="-220" font-size="14" opacity="0.4">1011011<animate attributeName="y" values="-220;250" dur="3.1s" repeatCount="indefinite" /></text>
-    <text x="325" y="-160" font-size="12" opacity="0.2">011100<animate attributeName="y" values="-160;250" dur="2.3s" repeatCount="indefinite" /></text>
-    <text x="365" y="-280" font-size="17" opacity="0.5">110010101<animate attributeName="y" values="-280;250" dur="4.0s" repeatCount="indefinite" /></text>
-    <text x="400" y="-110" font-size="15" opacity="0.7">010101<animate attributeName="y" values="-110;250" dur="2.0s" repeatCount="indefinite" /></text>
-    <text x="435" y="-240" font-size="13" opacity="0.3">10100110<animate attributeName="y" values="-240;250" dur="3.5s" repeatCount="indefinite" /></text>
-    <text x="475" y="-190" font-size="16" opacity="0.6">0011101<animate attributeName="y" values="-190;250" dur="2.8s" repeatCount="indefinite" /></text>
-    <text x="515" y="-140" font-size="12" opacity="0.4">110101<animate attributeName="y" values="-140;250" dur="2.5s" repeatCount="indefinite" /></text>
-    <text x="555" y="-270" font-size="15" opacity="0.5">011001011<animate attributeName="y" values="-270;250" dur="3.9s" repeatCount="indefinite" /></text>
-    <text x="590" y="-170" font-size="14" opacity="0.3">101010<animate attributeName="y" values="-170;250" dur="2.7s" repeatCount="indefinite" /></text>
-    <text x="630" y="-210" font-size="18" opacity="0.6">11011001<animate attributeName="y" values="-210;250" dur="3.6s" repeatCount="indefinite" /></text>
-    <text x="670" y="-130" font-size="12" opacity="0.2">001101<animate attributeName="y" values="-130;250" dur="2.2s" repeatCount="indefinite" /></text>
-    <text x="710" y="-290" font-size="16" opacity="0.5">101001101<animate attributeName="y" values="-290;250" dur="4.1s" repeatCount="indefinite" /></text>
-    <text x="750" y="-150" font-size="13" opacity="0.4">011100<animate attributeName="y" values="-150;250" dur="2.6s" repeatCount="indefinite" /></text>
-    <text x="780" y="-230" font-size="15" opacity="0.6">1101011<animate attributeName="y" values="-230;250" dur="3.2s" repeatCount="indefinite" /></text>
+  <!-- Clipped animated content -->
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle matrix grid lines -->
+    <g stroke="#161B22" stroke-width="1" opacity="0.6">
+      <line x1="0" y1="40" x2="850" y2="40" />
+      <line x1="0" y1="180" x2="850" y2="180" />
+    </g>
+
+    <!-- Animated binary Matrix rain (22 columns) -->
+    <g class="matrix-rain" fill="#00FF41">
+      <text x="18" y="-120" font-size="11" opacity="0.18">1010110<animate attributeName="y" values="-120;250" dur="2.5s" repeatCount="indefinite" /></text>
+      <text x="54" y="-210" font-size="13" opacity="0.30">0110010101<animate attributeName="y" values="-210;250" dur="3.8s" repeatCount="indefinite" /></text>
+      <text x="92" y="-150" font-size="12" opacity="0.22">1101001<animate attributeName="y" values="-150;250" dur="2.9s" repeatCount="indefinite" /></text>
+      <text x="130" y="-240" font-size="14" opacity="0.36">0011010110<animate attributeName="y" values="-240;250" dur="4.4s" repeatCount="indefinite" /></text>
+      <text x="168" y="-100" font-size="11" opacity="0.16">101011<animate attributeName="y" values="-100;250" dur="2.2s" repeatCount="indefinite" /></text>
+      <text x="206" y="-290" font-size="13" opacity="0.28">010100111<animate attributeName="y" values="-290;250" dur="4.1s" repeatCount="indefinite" /></text>
+      <text x="244" y="-175" font-size="12" opacity="0.20">1110010<animate attributeName="y" values="-175;250" dur="3.1s" repeatCount="indefinite" /></text>
+      <text x="282" y="-135" font-size="14" opacity="0.34">00101101<animate attributeName="y" values="-135;250" dur="2.6s" repeatCount="indefinite" /></text>
+      <text x="320" y="-220" font-size="12" opacity="0.24">1011011<animate attributeName="y" values="-220;250" dur="3.3s" repeatCount="indefinite" /></text>
+      <text x="358" y="-160" font-size="11" opacity="0.15">011100<animate attributeName="y" values="-160;250" dur="2.4s" repeatCount="indefinite" /></text>
+      <text x="396" y="-270" font-size="14" opacity="0.32">110010101<animate attributeName="y" values="-270;250" dur="4.2s" repeatCount="indefinite" /></text>
+      <text x="434" y="-110" font-size="13" opacity="0.40">010101<animate attributeName="y" values="-110;250" dur="2.3s" repeatCount="indefinite" /></text>
+      <text x="472" y="-235" font-size="12" opacity="0.20">10100110<animate attributeName="y" values="-235;250" dur="3.6s" repeatCount="indefinite" /></text>
+      <text x="510" y="-190" font-size="14" opacity="0.36">0011101<animate attributeName="y" values="-190;250" dur="3.0s" repeatCount="indefinite" /></text>
+      <text x="548" y="-140" font-size="11" opacity="0.22">110101<animate attributeName="y" values="-140;250" dur="2.7s" repeatCount="indefinite" /></text>
+      <text x="586" y="-265" font-size="13" opacity="0.30">011001011<animate attributeName="y" values="-265;250" dur="4.0s" repeatCount="indefinite" /></text>
+      <text x="624" y="-170" font-size="12" opacity="0.18">101010<animate attributeName="y" values="-170;250" dur="2.8s" repeatCount="indefinite" /></text>
+      <text x="662" y="-210" font-size="14" opacity="0.38">11011001<animate attributeName="y" values="-210;250" dur="3.7s" repeatCount="indefinite" /></text>
+      <text x="700" y="-130" font-size="11" opacity="0.16">001101<animate attributeName="y" values="-130;250" dur="2.4s" repeatCount="indefinite" /></text>
+      <text x="738" y="-280" font-size="13" opacity="0.30">101001101<animate attributeName="y" values="-280;250" dur="4.5s" repeatCount="indefinite" /></text>
+      <text x="776" y="-155" font-size="12" opacity="0.24">011100<animate attributeName="y" values="-155;250" dur="2.9s" repeatCount="indefinite" /></text>
+      <text x="814" y="-225" font-size="13" opacity="0.42">1101011<animate attributeName="y" values="-225;250" dur="3.4s" repeatCount="indefinite" /></text>
+    </g>
+
+    <!-- Center radial vignette for crisp typography contrast -->
+    <ellipse cx="425" cy="114" rx="370" ry="102" fill="url(#center-vignette)" />
+
+    <!-- Subtle horizontal scanline sweep -->
+    <rect x="0" y="-12" width="850" height="3" fill="#00FF41" opacity="0.08">
+      <animate attributeName="y" values="-12;230" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Top HUD status bar -->
+    <g class="mono" font-size="11" letter-spacing="1.2">
+      <circle cx="30" cy="22" r="3.5" fill="#00FF41">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="42" y="26" fill="#8B949E">SYS.STATUS: <tspan fill="#00FF41">ONLINE</tspan></text>
+      <text x="824" y="26" fill="#56D4DD" text-anchor="end" opacity="0.85">NODE://UNAND.HOMELAB</text>
+    </g>
+
+    <!-- Hero typography -->
+    <g class="mono" font-weight="700" text-anchor="middle">
+      <g clip-path="url(#typing-title)">
+        <text x="425" y="98" font-size="36" fill="#00FF41" letter-spacing="2" filter="url(#glow)">&gt;_ HELLO, FELLAS!</text>
+      </g>
+
+      <g clip-path="url(#typing-name)">
+        <text x="425" y="138" font-size="24" fill="#7AA2F7" letter-spacing="5" filter="url(#glow)">MUHAMMAD HABIB</text>
+      </g>
+
+      <text x="425" y="174" font-size="12" font-weight="500" fill="#8B949E" letter-spacing="2" opacity="0">
+        FULL-STACK &amp; MOBILE DEV  //  HOMELAB &amp; DEVOPS  //  AI &amp; CLOUD
+        <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur="0.7s" fill="freeze" />
+      </text>
+    </g>
+
+    <!-- HUD corner brackets -->
+    <g stroke="#00FF41" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="square">
+      <path d="M 14 34 L 14 14 L 34 14" />
+      <path d="M 816 14 L 836 14 L 836 34" />
+      <path d="M 14 186 L 14 206 L 34 206" />
+      <path d="M 816 206 L 836 206 L 836 186" />
+    </g>
   </g>
 
-  <g class="terminal-text" font-weight="bold" text-anchor="middle">
-    <g clip-path="url(#typing-title)">
-      <text x="50.2%" y="45.5%" font-size="38" fill="#00FF41" opacity="0.3" letter-spacing="2">>_ HELLO, FELLAS!</text>
-      <text x="50%" y="45%" font-size="38" fill="#00FF41" letter-spacing="2">>_ HELLO, FELLAS!</text>
-    </g>
-    
-    <g clip-path="url(#typing-name)">
-      <text x="50.2%" y="65.5%" font-size="26" fill="#7AA2F7" opacity="0.3" letter-spacing="4">MUHAMMAD HABIB</text>
-      <text x="50%" y="65%" font-size="26" fill="#7AA2F7" letter-spacing="4">MUHAMMAD HABIB</text>
-    </g>
-  </g>
+  <!-- Rounded frame border -->
+  <rect x="1" y="1" width="848" height="218" rx="12" fill="none" stroke="#30363D" stroke-width="1.5" />
 </svg>
